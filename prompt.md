@@ -87,20 +87,4 @@ Every important AI prompt used while building this project, in order.
 >    # | scenario | steps | expected | actual (blank) | pass/fail (blank).
 > 3. One line: "Reply with your test results or errors and we will fix them."
 
-**What AI produced:** The full backend (config, models, middleware, validators, controllers,
-routes, app, server), the full React client (api, context, components, pages, hooks, App,
-main, styles), both package.json files, `.env.example` files, this `prompt.md` and `README.md`.
 
-**What I reviewed/changed:** _TODO - fill this in yourself after reading the code. Be honest:
-what you actually read, what you changed, and why._
-
----
-
-<!-- Add the next prompts below as we go. Format:
-
-## Prompt 2 - <short title>
-**Prompt I gave:** <exact text>
-**What AI produced:** <1-3 lines>
-**What I reviewed/changed:** <honest notes>
-
--->
