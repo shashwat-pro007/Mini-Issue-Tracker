@@ -4,7 +4,7 @@ Every important AI prompt used while building this project, in order.
 
 ---
 
-## Prompt 1 - Full MERN build (master prompt)
+## **Prompt 1 - Full MERN build (master prompt)**
 
 **Prompt I gave:**
 
